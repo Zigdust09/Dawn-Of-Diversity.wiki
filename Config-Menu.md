@@ -1,1 +1,4 @@
 The config menu is a tool for admins to change the settings of Dawn of Diversity, it can be accessed by using the command "/function dod:config"
+
+Currently, the config menu looks like this:
+![Config Menu](https://github.com/chimkingOverlord/Dawn-Of-Diversity/blob/main/wiki_images/config_menu.png)
