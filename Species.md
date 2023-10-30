@@ -3,7 +3,7 @@ Some species have custom items that they can usually obtain by doing the command
 
 Species:
 
-###End Sprinter
+### End Sprinter
 End Sprinters are a teleporting species.
 
 They have an equip item. This item is called the "Teleporter".
