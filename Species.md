@@ -17,7 +17,10 @@ The Teleporting has a cooldown of ########### ticks even if the raycast hits not
 
 When submerged in water the player will take ############ damage every ############## seconds.
 
+End Sprinters have constant slowness 1.
+End Sprinters also have constant strength 2 in the end.
 
+Endermite and Endermen loose the ability to attack temporaroly when close to End Sprinters.
 
 ### Skyborn
 ### Puffer
