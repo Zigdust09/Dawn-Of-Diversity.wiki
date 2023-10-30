@@ -1,7 +1,8 @@
 Species are races the player gets to play as. Each are unique and add new mechanics and features.
 Some species have custom items that they can usually obtain by doing the command /trigger dod_################
 
-Species:
+
+## Species:
 
 ### End Sprinter
 End Sprinters are a teleporting species.
