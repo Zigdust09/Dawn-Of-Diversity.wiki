@@ -17,7 +17,7 @@ When submerged in water the player will take ############ damage every #########
 
 
 
-###Skyborn
-###Puffer
-###Night Walker
-###Egg Shifter
+### Skyborn
+### Puffer
+### Night Walker
+### Egg Shifter
