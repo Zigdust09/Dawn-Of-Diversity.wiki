@@ -1,9 +1,22 @@
 Species are races the player gets to play as. Each are unique and add new mechanics and features.
+Some species have custom items that they can usually obtain by doing the command /trigger dod_################
 
 Species:
 
-### * End Sprinter
-### * Skyborn
-### * Puffer
-### * Night Walker
-### * Egg Shifter
+###End Sprinter
+End Sprinters are a teleporting species.
+
+They have an equip item. This item is called the "Teleporter".
+
+If you right click with a Teleporter you will send out a 60 block raycast. If this hits a block the player will teleport to the hit location.
+If the raycast hits a mob or a non End Sprinter player it will instead stop at the mob/player and deal ############### hearts of damage. This damage will agro mobs such as Iron Golems.
+The Teleporting has a cooldown of ########### ticks even if the raycast hits nothing.
+
+When submerged in water the player will take ############ damage every ############## seconds.
+
+
+
+###Skyborn
+###Puffer
+###Night Walker
+###Egg Shifter
