@@ -2,8 +2,8 @@ Species are races the player gets to play as. Each are unique and add new mechan
 
 Species:
 
-* End Sprinter
-* Skyborn
-* Puffer
-* Night Walker
-* Egg Shifter
+# * End Sprinter
+# * Skyborn
+# * Puffer
+# * Night Walker
+# * Egg Shifter
