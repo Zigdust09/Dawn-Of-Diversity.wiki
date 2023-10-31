@@ -2,6 +2,7 @@
 
 Species are races the player gets to play as. Each are unique and add new mechanics and features.
 Some species have custom items that they can usually obtain by doing the command "/trigger dod_trigger_equip"
+All equip items are unbreakable unless otherwise specified.
 
 ### End Sprinter
 End Sprinters are a teleporting species.
@@ -34,7 +35,17 @@ Every block a Skyborn falls they gain half a heart of damage, if they hit someth
 ### Puffer
 Puffers are a underwater swimming species
 
-Puffers have 10 seconds of air above ground that will slowly diminish. Apon entering water it will go back up to 10
+Puffers have an equip item. This item is a trident with loyalty 5.
+Puffers get strength 1 when holding a trident.
+
+Puffers get constant Conduit Power 6, Dolphins Grace 2 and Haste 4 when in water.
+
+Puffers have 10 seconds of air above ground that will slowly diminish. Apon entering water it will go back up to 10.
+Puffers air also does not go down if the Puffer is within 50 blocks of a conduit in an item frame.
+Puffers that have run out of air take 2 damage every 1 second.
+
+When a puffer throws a trident it has unique properties. If the trident passes one of a few entities it will grab that entities and try to carry it with it.
+These entities include : Items, Ender Pearls, Arrows, Experience Orbs and Tnt.
 
 ### Night Walker
 ### Egg Shifter
