@@ -24,8 +24,17 @@ Endermite and Endermen loose the ability to attack temporarily when close to End
 ### Skyborn
 Skyborns are a flying species.
 
+Skyborns have two equip items. These items are an unbreakable elytra and a pair of fetherfalling 10 iron boots.
 
+Skyborns get levitation 1 when under Y level 50 making mining hard.
+Skyborns also don't have to eat above Y level 100.
+
+Every block a Skyborn falls they gain half a heart of damage, if they hit something while falling they will deal that much damage. This damage gets reset once the Skyborn stops falling or gets slow falling.
 
 ### Puffer
+Puffers are a underwater swimming species
+
+Puffers have 10 seconds of air above ground that will slowly diminish. Apon entering water it will go back up to 10
+
 ### Night Walker
 ### Egg Shifter
