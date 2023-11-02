@@ -36,7 +36,7 @@ Every block a Skyborn falls they gain half a heart of damage, if they hit someth
 Puffers are a underwater swimming species
 
 Puffers have an equip item. This item is a trident with loyalty 5.
-Puffers get strength 1 when holding a trident.
+Puffers get strength 1 and speed when holding this trident.
 
 Puffers get constant Conduit Power 6, Dolphins Grace 2 and Haste 4 when in water.
 
