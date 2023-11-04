@@ -67,6 +67,8 @@ By throwing an Amethyst Block you will launch any non player mob within to block
 ### Egg Shifter
 Egg Shifters are a hybrid species that can turn into a powerful chicken at will.
 
+Egg Shifters have 2 less health (1 heart) then normal.
+
 When sneaking the player will morph into a chicken.
 When in chicken form Egg Shifters will automatically drop any armour they are wearing.
 
@@ -77,6 +79,8 @@ If in chicken form for 3600 ticks (3 minutes) they will lay a Rotten Egg. When t
 
 ### Octo
 Octos are a underwater species of disguise.
+
+Octos have 4 extra health (2 hearts).
 
 Octos have permanent Conduit power 1 and Dolphins Grace 2.
 
