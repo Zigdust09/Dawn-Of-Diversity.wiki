@@ -68,6 +68,7 @@ By throwing an Amethyst Block you will launch any non player mob within to block
 Egg Shifters are a hybrid species that can turn into a powerful chicken at will.
 
 When sneaking the player will morph into a chicken.
+When in chicken form Egg Shifters will automatically drop any armour they are wearing.
 
 In chicken form Egg Shifters don't take fall damage.
 In chicken form Egg Shifters get Speed 6 and Hunger 2. They also get 13+ damage and 6 less health (3 hearts).
