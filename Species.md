@@ -65,3 +65,11 @@ Eating Rotten Flesh gives Night Walkers Saturation 3.
 By throwing an Amethyst Block you will launch any non player mob within to blocks in the direction your looking.
 
 ### Egg Shifter
+Egg Shifters are a hybrid species that can turn into a powerful chicken at will.
+
+When sneaking the player will morph into a chicken.
+
+In chicken form Egg Shifters don't take fall damage.
+In chicken form Egg Shifters get Speed 6 and Hunger 2. They also get 13+ damage and 6 less health (3 hearts).
+
+If in chicken form for 3600 ticks (3 minutes) they will lay a Rotten Egg. When thrown the Rotten Egg will produce smoke providing cover for anything nearby.
