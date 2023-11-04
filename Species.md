@@ -74,3 +74,18 @@ In chicken form Egg Shifters don't take fall damage.
 In chicken form Egg Shifters get Speed 6 and Hunger 2. They also get 13+ damage and 6 less health (3 hearts).
 
 If in chicken form for 3600 ticks (3 minutes) they will lay a Rotten Egg. When thrown the Rotten Egg will produce smoke providing cover for anything nearby.
+
+### Octo
+Octos are a underwater species of disguise.
+
+Octos have permanent Conduit power 1 and Dolphins Grace 2.
+
+When standing still for30 seconds or more you will get Regeneration 1.
+
+When outside of water Octos will get blindness. Unless they are being rained apon.
+
+Octos get Invisibility (with particles) when below 12 health (6 hearts). They also get Invisibility without particles when on 1 health (half a heart).
+
+For every 500 ticks (25 seconds) that they stand still, Octos will get half a heart more damage, this is reset to 0 when an octo moves.
+
+Note it is possible for an octo to move extremely little and not reset these timers, so moving very slowly is a possibility.
