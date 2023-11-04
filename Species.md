@@ -54,11 +54,14 @@ Night walkers have constant night vision.
 
 In light (Light level above 7) Night Walkers get: Hunger 3, Darkness 3, Weakness 3 and Slowness 4.
 In darkness (Light level below 7) Night walkers get: Speed 2, Strength 1 and Haste 2.
+
 When below 6 and a half hearts (7 health) Night Walkers get invisibility (with particles).
+
 Night walkers have constant night vision.
 Night walkers cant get hunger or poison in light. 
 
 Eating Rotten Flesh gives Night Walkers Saturation 3.
 
+By throwing an Amethyst Block you will launch any non player mob within to blocks in the direction your looking.
 
 ### Egg Shifter
