@@ -93,3 +93,6 @@ Octos get Invisibility (with particles) when below 12 health (6 hearts). They al
 For every 500 ticks (25 seconds) that they stand still, Octos will get half a heart more damage, this is reset to 0 when an octo moves.
 
 Note it is possible for an octo to move extremely little and not reset these timers, so moving very slowly is a possibility.
+
+### Fire Born
+Fire Borns are a species based on fire and all things hot.
